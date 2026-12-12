@@ -86,3 +86,5 @@ sh start.sh
 ## 라이선스와 출처
 
 Reverse Artex는 [MIT 라이선스](LICENSE)를 따르는 별도 방어 프로젝트입니다. 단일 바이너리, 내장 콘솔, 실행 스크립트 구조는 [ARTEX 글로벌판](https://github.com/jiwoochris/artex-global)을 참고했습니다.
+
+© 2026 HA JEONGHYEON ([Star-Ring](https://www.star-ring-global.com/)). All rights reserved.

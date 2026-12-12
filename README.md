@@ -86,3 +86,5 @@ To check a stopped default collector store, run `.\reverse-artex.exe -recover-ch
 ## License and provenance
 
 Reverse Artex is a separate defensive project under the [MIT License](LICENSE). Its single-binary, embedded-console, and launcher layout draws on [ARTEX Global Edition](https://github.com/jiwoochris/artex-global).
+
+© 2026 HA JEONGHYEON ([Star-Ring](https://www.star-ring-global.com/)). All rights reserved.
